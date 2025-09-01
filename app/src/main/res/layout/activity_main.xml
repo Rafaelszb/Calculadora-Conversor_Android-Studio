@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF"
+    android:backgroundTint="#FFFFFF"
+    tools:context=".MainActivity">
+
+
+    <ImageView
+        android:id="@+id/imageView13"
+        android:layout_width="183dp"
+
+        android:layout_height="245dp"
+        android:layout_marginEnd="-30dp"
+        android:layout_marginBottom="-145dp"
+        android:src="@drawable/circle"
+        app:layout_constraintBottom_toTopOf="@+id/imageView12"
+        app:layout_constraintEnd_toStartOf="@+id/buttonSeven" />
+
+    <ImageView
+        android:id="@+id/imageView9"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+
+        android:layout_marginEnd="-40dp"
+        android:layout_marginBottom="-30dp"
+        android:src="@drawable/circle"
+        app:layout_constraintBottom_toTopOf="@+id/textView"
+        app:layout_constraintEnd_toStartOf="@+id/imageView11" />
+
+    <ImageView
+        android:id="@+id/imageView10"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+
+        android:layout_marginEnd="-60dp"
+        android:layout_marginBottom="-40dp"
+        android:src="@drawable/circle"
+        app:layout_constraintBottom_toTopOf="@+id/view4"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView11"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+
+        android:layout_marginEnd="-240dp"
+        android:layout_marginBottom="-30dp"
+        android:src="@drawable/circle"
+        app:layout_constraintBottom_toTopOf="@+id/view4"
+        app:layout_constraintEnd_toStartOf="@+id/textView" />
+
+    <ImageView
+        android:id="@+id/imageView4"
+        android:layout_width="268dp"
+        android:layout_height="175dp"
+
+        android:layout_marginTop="-50dp"
+        android:layout_marginEnd="-20dp"
+        android:layout_marginBottom="-180dp"
+        android:src="@drawable/circle"
+        app:layout_constraintBottom_toTopOf="@+id/imageView13"
+        app:layout_constraintEnd_toStartOf="@+id/buttonEqual"
+        app:layout_constraintTop_toBottomOf="@+id/imageView13" />
+
+    <ImageView
+        android:id="@+id/imageView5"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+
+        android:layout_marginStart="-32dp"
+        android:layout_marginEnd="-30dp"
+        android:layout_marginBottom="-180dp"
+        android:src="@drawable/circle"
+        app:layout_constraintBottom_toTopOf="@+id/imageView4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/buttonPoint" />
+
+    <ImageView
+        android:id="@+id/imageView12"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+
+        android:layout_marginStart="-20dp"
+        android:layout_marginBottom="-40dp"
+        android:src="@drawable/circle2"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView6"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+
+        android:layout_marginStart="-20dp"
+        android:layout_marginBottom="-120dp"
+        android:src="@drawable/circle2"
+        app:layout_constraintBottom_toTopOf="@+id/imageView9"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView7"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+
+        android:layout_marginEnd="-60dp"
+        android:layout_marginBottom="-195dp"
+        android:src="@drawable/circle2"
+        app:layout_constraintBottom_toTopOf="@+id/imageView6"
+        app:layout_constraintEnd_toStartOf="@+id/imageView8" />
+
+    <ImageView
+        android:id="@+id/imageView8"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+
+        android:layout_marginEnd="-40dp"
+        android:layout_marginBottom="30dp"
+        android:src="@drawable/circle2"
+        app:layout_constraintBottom_toTopOf="@+id/view3"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+
+        android:layout_marginBottom="-50dp"
+        android:src="@drawable/circle2"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/buttonEqual" />
+
+    <ImageView
+        android:id="@+id/imageView3"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+
+        android:layout_marginEnd="-50dp"
+        android:layout_marginBottom="-30dp"
+        android:src="@drawable/circle2"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <View
+        android:id="@+id/view3"
+        class="android.widget.Button"
+        android:layout_width="255dp"
+        android:layout_height="100dp"
+        android:layout_marginEnd="-55dp"
+        android:layout_marginBottom="-85dp"
+        android:background="#FDEBFB"
+        android:elevation="0sp"
+        android:ellipsize="start"
+        android:fadeScrollbars="true"
+        app:layout_constraintBottom_toTopOf="@+id/textView"
+        app:layout_constraintEnd_toStartOf="@+id/imageView10" />
+
+    <View
+        android:id="@+id/view4"
+        class="android.widget.Button"
+        android:layout_width="230dp"
+        android:layout_height="70dp"
+        android:layout_marginEnd="-243dp"
+        android:layout_marginBottom="-85dp"
+        android:background="#B0ACF9"
+        android:elevation="0sp"
+        android:ellipsize="start"
+        android:fadeScrollbars="true"
+        app:layout_constraintBottom_toTopOf="@+id/view3"
+        app:layout_constraintEnd_toStartOf="@+id/view3" />
+
+    <Button
+        android:id="@+id/buttonPercent"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginEnd="16dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:text="%"
+        android:textColor="#050303"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/buttonNine"
+        app:layout_constraintEnd_toStartOf="@+id/buttonDiv"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp" />
+
+    <Button
+        android:id="@+id/buttonAC"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginStart="36dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:lineSpacingExtra="1sp"
+        android:text="AC"
+        android:textAlignment="center"
+        android:textColor="#000000"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/buttonSeven"
+        app:layout_constraintStart_toStartOf="parent"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp" />
+
+    <Button
+        android:id="@+id/buttonSeven"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginStart="16dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:text="7"
+        android:textColor="#000000"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/buttonFour"
+        app:layout_constraintStart_toEndOf="@+id/buttonEight"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp"
+        tools:ignore="DuplicateIds" />
+
+    <Button
+        android:id="@+id/buttonFive"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginStart="16dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:text="5"
+        android:textColor="#000000"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/buttonTwo"
+        app:layout_constraintStart_toEndOf="@+id/buttonFour"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp" />
+
+    <Button
+        android:id="@+id/buttonEight"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginStart="36dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:text="8"
+        android:textColor="#000000"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/buttonFour"
+        app:layout_constraintStart_toStartOf="parent"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp" />
+
+    <Button
+        android:id="@+id/buttonDiv"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginEnd="36dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:text="÷"
+        android:textColor="#000000"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/buttonProduct"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp" />
+
+    <Button
+        android:id="@+id/buttonEqual"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginEnd="36dp"
+        android:layout_marginBottom="36dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:text="="
+        android:textColor="#000000"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp" />
+
+    <Button
+        android:id="@+id/buttonMinus"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginEnd="36dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:text="-"
+        android:textColor="#000000"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/buttonPlus"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp" />
+
+    <Button
+        android:id="@+id/buttonProduct"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginEnd="36dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:text="x"
+        android:textColor="#000000"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/buttonMinus"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp" />
+
+    <Button
+        android:id="@+id/buttonPlus"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginEnd="36dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:text="+"
+        android:textColor="#000000"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/buttonEqual"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp" />
+
+    <Button
+        android:id="@+id/buttonNine"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginEnd="16dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:text="9"
+        android:textColor="#050303"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/buttonSix"
+        app:layout_constraintEnd_toStartOf="@+id/buttonProduct"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp" />
+
+    <Button
+        android:id="@+id/buttonSix"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginEnd="16dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:text="6"
+        android:textColor="#050303"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/buttonThree"
+        app:layout_constraintEnd_toStartOf="@+id/buttonMinus"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp" />
+
+    <Button
+        android:id="@+id/buttonThree"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginEnd="16dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:text="3"
+        android:textColor="#050303"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/buttonPoint"
+        app:layout_constraintEnd_toStartOf="@+id/buttonPlus"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp" />
+
+    <Button
+        android:id="@+id/buttonPoint"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="36dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:text="."
+        android:textColor="#050303"
+        android:textSize="40dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/buttonEqual"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp" />
+
+    <Button
+        android:id="@+id/buttonZero"
+        android:layout_width="156dp"
+        android:layout_height="70dp"
+        android:layout_marginStart="36dp"
+        android:layout_marginBottom="36dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:text="0"
+        android:textColor="#0D0909"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp" />
+
+    <Button
+        android:id="@+id/buttonTwo"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginStart="16dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:text="2"
+        android:textColor="#000000"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/buttonZero"
+        app:layout_constraintStart_toEndOf="@+id/buttonOne"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp" />
+
+    <Button
+        android:id="@+id/buttonFour"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginStart="36dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:text="4"
+        android:textColor="#000000"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/buttonOne"
+        app:layout_constraintStart_toStartOf="parent"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp" />
+
+    <Button
+        android:id="@+id/buttonOne"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginStart="36dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:text="1"
+        android:textColor="#000000"
+        android:textSize="30dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/buttonZero"
+        app:layout_constraintStart_toStartOf="parent"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp" />
+
+    <Button
+        android:id="@+id/buttonParent"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_marginStart="16dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:text="( )"
+        android:textColor="#000000"
+        android:textSize="20sp"
+        android:textStyle="bold"
+
+        app:layout_constraintBottom_toTopOf="@+id/buttonEight"
+        app:layout_constraintStart_toEndOf="@+id/buttonAC"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp" />
+
+
+    <!-- Botão que vai para o Conversor.kt -->
+    <Button
+        android:id="@+id/buttonChangeTab"
+        android:layout_width="170dp"
+        android:layout_height="70dp"
+        android:backgroundTint="#B3ADFF"
+        android:elevation="5dp"
+        android:text="Conversor"
+        android:textColor="#000000"
+        android:textSize="20sp"
+
+        android:textStyle="bold"
+        app:layout_constraintBottom_toTopOf="@+id/view4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.197"
+        app:strokeColor="#B3ADFF"
+        app:strokeWidth="5dp" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="266dp"
+        android:layout_height="112dp"
+        android:layout_marginEnd="-60dp"
+        android:layout_marginBottom="30dp"
+        android:fontFamily="@font/kaushan_script"
+        android:text="Calculator"
+        android:textAlignment="center"
+        android:textAllCaps="false"
+        android:textColor="#3F3F3F"
+        android:textSize="62sp"
+        android:translationY="-10sp"
+        app:layout_constraintBottom_toTopOf="@+id/textView2"
+        app:layout_constraintEnd_toStartOf="@+id/imageView10" />
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="80dp"
+        android:layout_marginBottom="42dp"
+        android:fontFamily="@font/dancing_script"
+        android:text="Davi Dávila and Rafael Barbosa"
+        android:textColor="#B1ADFB"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:translationY="-50sp"
+        app:layout_constraintBottom_toTopOf="@+id/editText"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <View
+        android:id="@+id/view"
+        class="android.widget.Button"
+        android:layout_width="358dp"
+        android:layout_height="85dp"
+        android:layout_marginStart="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="43dp"
+        android:background="#FDEBFB"
+        android:elevation="0sp"
+        android:ellipsize="end"
+        app:layout_constraintBottom_toTopOf="@+id/buttonPercent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="170dp"
+        android:fontFamily="@font/dancing_script"
+        android:text="Made by"
+        android:textColor="#B1ADFB"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:translationY="-50sp"
+        app:layout_constraintBottom_toTopOf="@+id/textView3"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <EditText
+        android:id="@+id/editText"
+        android:layout_width="352dp"
+        android:layout_height="78dp"
+        android:layout_marginStart="44dp"
+        android:layout_marginEnd="44dp"
+        android:layout_marginBottom="48dp"
+        android:backgroundTint="#B0AAFD"
+        android:cursorVisible="false"
+        android:elevation="1sp"
+        android:focusable="auto"
+        android:hint="0"
+        android:inputType="none"
+        android:clickable="false"
+        android:textColor="#000000"
+        android:textSize="32sp"
+        android:visibility="visible"
+        app:layout_constraintBottom_toTopOf="@+id/buttonAC"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.517"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

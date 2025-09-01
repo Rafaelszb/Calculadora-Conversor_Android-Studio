@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="wrap_content"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:backgroundTint="#FFFFFF"
+    tools:context=".MainActivity">
+
+
+    <ImageView
+        android:id="@+id/imageView10"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+
+        android:layout_marginEnd="-60dp"
+        android:layout_marginBottom="-40dp"
+        android:src="@drawable/circle"
+        android:visibility="visible"
+        app:layout_constraintBottom_toTopOf="@+id/view4"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView9"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+
+        android:layout_marginEnd="-40dp"
+        android:layout_marginBottom="-30dp"
+        android:src="@drawable/circle"
+        android:visibility="visible"
+        app:layout_constraintBottom_toTopOf="@+id/textView"
+        app:layout_constraintEnd_toStartOf="@+id/imageView11" />
+
+    <ImageView
+        android:id="@+id/imageView11"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+
+        android:layout_marginEnd="-240dp"
+        android:layout_marginBottom="-30dp"
+        android:src="@drawable/circle"
+        android:visibility="visible"
+        app:layout_constraintBottom_toTopOf="@+id/view4"
+        app:layout_constraintEnd_toStartOf="@+id/textView" />
+
+    <ImageView
+        android:id="@+id/imageView6"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+
+        android:layout_marginStart="-20dp"
+        android:layout_marginBottom="-120dp"
+        android:src="@drawable/circle2"
+        android:visibility="visible"
+        app:layout_constraintBottom_toTopOf="@+id/imageView9"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageView
+        android:id="@+id/imageView7"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+
+        android:layout_marginEnd="-60dp"
+        android:layout_marginBottom="-195dp"
+        android:src="@drawable/circle2"
+        android:visibility="visible"
+        app:layout_constraintBottom_toTopOf="@+id/imageView6"
+        app:layout_constraintEnd_toStartOf="@+id/imageView8" />
+
+    <ImageView
+        android:id="@+id/imageView8"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+
+        android:layout_marginEnd="-40dp"
+        android:layout_marginBottom="30dp"
+        android:src="@drawable/circle2"
+        android:visibility="visible"
+        app:layout_constraintBottom_toTopOf="@+id/view3"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <View
+        android:id="@+id/view3"
+        class="android.widget.Button"
+        android:layout_width="255dp"
+        android:layout_height="100dp"
+        android:layout_marginEnd="-55dp"
+        android:layout_marginBottom="-85dp"
+        android:background="#FDEBFB"
+        android:elevation="0sp"
+        android:ellipsize="start"
+        android:fadeScrollbars="true"
+        app:layout_constraintBottom_toTopOf="@+id/textView"
+        app:layout_constraintEnd_toStartOf="@+id/imageView10" />
+
+    <View
+        android:id="@+id/view4"
+        class="android.widget.Button"
+        android:layout_width="230dp"
+        android:layout_height="70dp"
+        android:layout_marginEnd="-243dp"
+        android:layout_marginBottom="-85dp"
+        android:background="#B0ACF9"
+        android:elevation="0sp"
+        android:ellipsize="start"
+        android:fadeScrollbars="true"
+        app:layout_constraintBottom_toTopOf="@+id/view3"
+        app:layout_constraintEnd_toStartOf="@+id/view3" />
+
+    <Button
+        android:id="@+id/buttonZero"
+        android:layout_width="156dp"
+        android:layout_height="70dp"
+        android:layout_marginStart="127dp"
+        android:layout_marginEnd="128dp"
+        android:layout_marginBottom="269dp"
+        android:backgroundTint="#CACAFC"
+        android:elevation="5dp"
+        android:text="Converter"
+        android:textColor="#404040"
+        android:textSize="20dp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textViewDollar"
+        app:strokeColor="#B1ADFB"
+        app:strokeWidth="5dp" />
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="266dp"
+        android:layout_height="112dp"
+        android:layout_marginTop="200dp"
+        android:layout_marginEnd="-60dp"
+        android:fontFamily="@font/kaushan_script"
+        android:text="Conversor"
+        android:textAlignment="center"
+        android:textAllCaps="false"
+        android:textColor="#3F3F3F"
+        android:textSize="62sp"
+        android:translationX="-4dp"
+        android:translationY="-10sp"
+        app:layout_constraintEnd_toStartOf="@+id/imageView10"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toEndOf="@+id/imageView9"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <TextView
+        android:id="@+id/textView3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="70dp"
+        android:layout_marginEnd="70dp"
+        android:layout_marginBottom="-30dp"
+        android:fontFamily="@font/dancing_script"
+        android:text="Davi Dávila and Rafael Barbosa"
+        android:textColor="#B1ADFB"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:translationY="-50sp"
+        app:layout_constraintBottom_toTopOf="@+id/view"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:fontFamily="@font/dancing_script"
+        android:text="Made by"
+        android:textColor="#B1ADFB"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:translationY="-50sp"
+        app:layout_constraintBottom_toTopOf="@+id/textView3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/view3" />
+
+    <!-- Botão que vai para a Calculadora -->
+
+    <EditText
+        android:id="@+id/editText"
+        android:layout_width="280dp"
+        android:layout_height="80dp"
+        android:layout_marginStart="-285dp"
+        android:layout_marginBottom="-85dp"
+        android:backgroundTint="#B0AAFD"
+        android:cursorVisible="false"
+        android:elevation="1sp"
+        android:focusable="auto"
+        android:hint="0,00"
+        android:inputType="numberDecimal"
+        android:textColor="#000000"
+        android:textSize="32sp"
+        android:visibility="visible"
+        app:layout_constraintBottom_toTopOf="@+id/view"
+        app:layout_constraintStart_toEndOf="@+id/view" />
+
+    <View
+        android:id="@+id/view"
+        class="android.widget.Button"
+        android:layout_width="360dp"
+        android:layout_height="90dp"
+        android:layout_marginStart="26dp"
+        android:layout_marginEnd="26dp"
+        android:layout_marginBottom="10dp"
+        android:background="#FDEBFB"
+        android:elevation="0sp"
+        android:ellipsize="end"
+        app:layout_constraintBottom_toTopOf="@+id/textViewDollar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+
+    <TextView
+        android:id="@+id/textViewDollar"
+        android:layout_width="360dp"
+        android:layout_height="90dp"
+        android:layout_marginStart="26dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="26dp"
+        android:background="#FDEBFB"
+        android:backgroundTint="#FDEBFB"
+        android:gravity="center_vertical"
+        android:paddingStart="10dp"
+        android:text="US$ 0,00"
+        android:textColor="#4D5056"
+        android:textSize="32sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/view" />
+
+    <TextView
+        android:id="@+id/textViewDollar2"
+        android:layout_width="65dp"
+        android:layout_height="87dp"
+        android:layout_marginStart="26dp"
+        android:layout_marginBottom="10dp"
+        android:background="#FDEBFB"
+        android:backgroundTint="#FDEBFB"
+        android:gravity="center_vertical"
+        android:paddingStart="10dp"
+        android:text="R$"
+        android:textColor="#4D5056"
+        android:textSize="32sp"
+        app:layout_constraintBottom_toTopOf="@+id/textViewDollar"
+        app:layout_constraintEnd_toStartOf="@+id/editText"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/buttonChangeTab"
+        android:layout_width="170dp"
+        android:layout_height="70dp"
+        android:backgroundTint="#B3ADFF"
+        android:text="Calculadora"
+        android:textColor="#000000"
+        android:textSize="20sp"
+
+        android:textStyle="bold"
+        android:visibility="visible"
+        app:layout_constraintBottom_toTopOf="@+id/view4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.19"
+        app:strokeColor="#B3ADFF"
+        app:strokeWidth="5dp"
+        tools:visibility="visible" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
